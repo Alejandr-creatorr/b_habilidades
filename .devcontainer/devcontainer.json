@@ -1,3 +1,4 @@
+
 {
   "forwardPorts": [3000, 5500],
   "portsAttributes": {
@@ -12,5 +13,7 @@
       "visibility": "public"
     }
   },
-  "postStartCommand": "bash .devcontainer/iniciar.sh"
+  "postStartCommand": "bash .devcontainer/iniciar.sh",
+  "postAttachCommand": "bash .devcontainer/iniciar.sh"
 }
+
